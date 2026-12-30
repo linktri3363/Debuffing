@@ -1,3 +1,18 @@
+> [!CAUTION]
+> # 🛑 DO NOT CONTACT ME IN GAME ABOUT THIRD-PARTY CONTENT OR ADD-ONS 🛑
+> **This means no tells, no party chat, no linkshell chat. Do not bring it up in game at all.**
+
+# Debuffing
+
+A Windower 4 addon for Final Fantasy XI that lists the debuffs on your target with timers, and can learn how long yours last.
+
+> The same tracking is also built into [EnemyBar2](https://github.com/linktri3363/EnemyBar2) (`//eb df`), shown as icons. If you use EnemyBar2, you don't need both.
+
+## Installation
+
+1. Put the files in `Windower/addons/Debuffing/`.
+2. In game: `//lua load debuffing`
+
 <img width="272" height="285" alt="0" src="https://github.com/user-attachments/assets/c8692241-9d50-458a-aef3-d81c5fd0363a" />
 <img width="272" height="284" alt="1" src="https://github.com/user-attachments/assets/f97f5717-33ba-4fe0-84cb-4c6f41885050" />
 
